@@ -35,4 +35,4 @@ Toute copie, modification, distribution, vente ou utilisation commerciale de ce 
 *   **Langage** : TypeScript
 
 ---
-*Fait avec passion et expertise par Bilal Maayoud.*
+*Fait avec passion par B.Maayoud.*
