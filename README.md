@@ -1,7 +1,7 @@
-# billy-gestion-pro
+# Billy-gestion-pro
 Logiciel de gestion de rendez-vous, calendrier et tâches. Multi-sites et exports PDF/Excel. © Bilal Maayoud.
 
-# Billy - Gestion de Rendez-vous Expert
+# Billy - Gestion de Rendez-vous 
 
 
 **Billy** est une solution logicielle haut de gamme conçue pour la gestion centralisée de rendez-vous, l'organisation de tâches et le suivi multi-sites.
