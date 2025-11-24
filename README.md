@@ -21,8 +21,8 @@ Ce projet a été développé avec une attention particulière portée à l'exp�
 
 **© Bilal Maayoud - Tous droits réservés.**
 
-Ce logiciel est la propriété intellectuelle exclusive de **Bilal Maayoud**.
-*   **Email** : bilal.maayoud@live.fr
+Ce logiciel est la propriété intellectuelle exclusive de **B.Maayoud**.
+*   **Email** : b.maayoud@live.fr
 
 Toute copie, modification, distribution, vente ou utilisation commerciale de ce code source ou de l'application sans l'autorisation écrite explicite de l'auteur est **strictement interdite**. Des poursuites pourront être engagées en cas de non-respect de ces droits.
 
